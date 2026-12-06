@@ -1,0 +1,250 @@
+{
+ "employees": [
+  {
+   "id": "5673",
+   "staffId": "5673",
+   "name": "Demo User",
+   "job": "MEP Engineer",
+   "loc": "Jeddah",
+   "email": "demo.user@example.com",
+   "assets": [
+    {
+     "type": "laptop",
+     "sn": "DEMO-LT-000",
+     "tag": "TPC01"
+    },
+    {
+     "type": "sim",
+     "sn": "500000000",
+     "fee": 230
+    },
+    {
+     "type": "tablet",
+     "sn": "DEMO-TB-000"
+    }
+   ]
+  },
+  {
+   "id": "5763",
+   "staffId": "5763",
+   "name": "Sara Ahmed",
+   "job": "Facility Engineer",
+   "loc": "Makkah",
+   "email": "s.ahmed@example.com",
+   "assets": [
+    {
+     "type": "laptop",
+     "sn": "DEMO-LT-001",
+     "tag": "TPC02"
+    }
+   ]
+  },
+  {
+   "id": "5775",
+   "staffId": "5775",
+   "name": "Omar Khalid",
+   "job": "FM Supervisor",
+   "loc": "Riyadh",
+   "email": "o.khalid@example.com",
+   "assets": [
+    {
+     "type": "laptop",
+     "sn": "DEMO-LT-002",
+     "tag": "TPC03"
+    },
+    {
+     "type": "sim",
+     "sn": "500000002",
+     "fee": 230
+    }
+   ]
+  },
+  {
+   "id": "5740",
+   "staffId": "5740",
+   "name": "Faisal Nasser",
+   "job": "CAFM Admin",
+   "loc": "Al-Madinah",
+   "email": "f.nasser@example.com",
+   "assets": [
+    {
+     "type": "laptop",
+     "sn": "DEMO-LT-003",
+     "tag": "TPC04"
+    },
+    {
+     "type": "tablet",
+     "sn": "DEMO-TB-003"
+    }
+   ]
+  },
+  {
+   "id": "5683",
+   "staffId": "5683",
+   "name": "Huda Saleh",
+   "job": "HSE Officer",
+   "loc": "Jeddah",
+   "email": "h.saleh@example.com",
+   "assets": [
+    {
+     "type": "laptop",
+     "sn": "DEMO-LT-004",
+     "tag": "TPC05"
+    },
+    {
+     "type": "sim",
+     "sn": "500000004",
+     "fee": 230
+    }
+   ]
+  },
+  {
+   "id": "5684",
+   "staffId": "",
+   "name": "Yousef Ali",
+   "job": "Project Manager",
+   "loc": "Makkah",
+   "email": "y.ali@example.com",
+   "assets": [
+    {
+     "type": "laptop",
+     "sn": "DEMO-LT-005",
+     "tag": "TPC06"
+    }
+   ]
+  },
+  {
+   "id": "5786",
+   "staffId": "5786",
+   "name": "Mona Hassan",
+   "job": "MEP Engineer",
+   "loc": "Riyadh",
+   "email": "m.hassan@example.com",
+   "assets": [
+    {
+     "type": "laptop",
+     "sn": "DEMO-LT-006",
+     "tag": "TPC07"
+    },
+    {
+     "type": "sim",
+     "sn": "500000006",
+     "fee": 230
+    },
+    {
+     "type": "tablet",
+     "sn": "DEMO-TB-006"
+    }
+   ]
+  },
+  {
+   "id": "6007",
+   "staffId": "6007",
+   "name": "Ali Saeed",
+   "job": "Facility Engineer",
+   "loc": "Al-Madinah",
+   "email": "a.saeed@example.com",
+   "assets": [
+    {
+     "type": "laptop",
+     "sn": "DEMO-LT-007",
+     "tag": "TPC08"
+    }
+   ]
+  },
+  {
+   "id": "6008",
+   "staffId": "6008",
+   "name": "Noura Fahad",
+   "job": "FM Supervisor",
+   "loc": "Jeddah",
+   "email": "n.fahad@example.com",
+   "assets": [
+    {
+     "type": "laptop",
+     "sn": "DEMO-LT-008",
+     "tag": "TPC09"
+    },
+    {
+     "type": "sim",
+     "sn": "500000008",
+     "fee": 230
+    }
+   ]
+  },
+  {
+   "id": "6009",
+   "staffId": "6009",
+   "name": "Majed Turki",
+   "job": "CAFM Admin",
+   "loc": "Makkah",
+   "email": "m.turki@example.com",
+   "assets": [
+    {
+     "type": "laptop",
+     "sn": "DEMO-LT-009",
+     "tag": "TPC10"
+    },
+    {
+     "type": "tablet",
+     "sn": "DEMO-TB-009"
+    }
+   ]
+  },
+  {
+   "id": "6010",
+   "staffId": "6010",
+   "name": "Reem Adel",
+   "job": "HSE Officer",
+   "loc": "Riyadh",
+   "email": "r.adel@example.com",
+   "assets": [
+    {
+     "type": "laptop",
+     "sn": "DEMO-LT-010",
+     "tag": "TPC11"
+    },
+    {
+     "type": "sim",
+     "sn": "500000010",
+     "fee": 230
+    }
+   ]
+  },
+  {
+   "id": "6011",
+   "staffId": "6011",
+   "name": "Hassan Omar",
+   "job": "Project Manager",
+   "loc": "Al-Madinah",
+   "email": "h.omar@example.com",
+   "assets": [
+    {
+     "type": "laptop",
+     "sn": "DEMO-LT-011",
+     "tag": "TPC12"
+    }
+   ]
+  }
+ ],
+ "shared": [
+  {
+   "type": "printer",
+   "sn": "DEMO-PR-01",
+   "desc": "Main office printer",
+   "loc": "Jeddah"
+  },
+  {
+   "type": "router",
+   "sn": "DEMO-RT-01",
+   "desc": "Site router",
+   "loc": "Makkah"
+  },
+  {
+   "type": "monitor",
+   "sn": "DEMO-MN-01",
+   "desc": "Meeting room screen",
+   "loc": "Riyadh"
+  }
+ ]
+}
